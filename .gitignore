@@ -1,0 +1,14 @@
+# Compiled binaries
+a.out
+*.o
+*.so
+*.a
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+
+# System files
+.DS_Store
